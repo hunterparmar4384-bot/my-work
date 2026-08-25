@@ -1,0 +1,448 @@
+.top{
+    width: 1326px;
+    height: 32px;
+    background-color: #023b6d;
+    display: flex;
+    align-items: center;
+    position: absolute;
+    top: 0; 
+   box-sizing: border-box;
+   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+}
+.logo{
+    width: 178.5px;
+    height: 25px;
+    padding-left: 10px;    
+}
+.logo img{
+    width: 178.05px;
+    height: 25px;
+    display: block;
+    object-fit: contain;
+}
+.box{
+    width: 116px;
+    height: 36px;
+    margin-top: 2px;
+    display: flex;
+    align-items: center;    
+    margin-left: 40px;
+}
+.desktop{
+     color: #fff;
+     font-size: 20px;
+     margin-top: 7px;
+    }
+.tablet{
+     font-size: 20px;
+     margin-top: 7px;
+     color: rgba(255, 255, 255, 0.479);
+}
+.tablet:hover{
+    color: #fff;
+    transition: 0.3s;
+}
+.current-template{
+    margin-top: -2px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-left: 10px;
+    margin-left: 357px;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+    gap: 10px;
+}
+.left{
+     color: rgba(255, 255, 255, 0.479);
+}
+.left:hover{
+    color: #fff;
+    transition: 0.3s;
+}
+.navigate{
+    display: flex;
+    margin-left: auto;
+    align-items: center;
+    width: 172.5px;
+    height: 32px;    
+ }
+.dwn{
+    background: #00a6eb;
+    color: #fff;
+    font-size: 13px;
+    padding: 0 16px;
+    height: 32px;
+    font-weight: 700;
+    margin-left: 15px;
+    line-height: 35px;    
+}
+.nav{
+     width: 1326px;
+     height: 52.5px;
+     padding: 25px 0px;
+     border-bottom: 1px solid #343a40;
+    background-color:  #101a20;
+    display: flex;
+}
+.nav-sub{
+    width: 1116px;
+    height: 52.5px;
+    padding: 10px 12px;
+    margin: 0px 105.500px;
+    align-items: center !important;
+    justify-content: space-between !important;
+    display: flex !important;   
+}
+.nav-sub ul{
+     margin: 0;
+    padding: 0;
+    color: #E8E7f7;
+    display: flex;
+    list-style: none;    
+    align-items: center;  
+}
+.nav-sub ul li{
+    padding: 15px 28px 15px 0;
+}
+.nav-sub ul li a{
+    text-decoration: none;
+    color: #fff;
+    font-weight: 200;
+    font-family: "Poppins", sans-serif;
+    padding: 0 2px;
+    font-weight: 400;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    white-space: nowrap;
+    transition: 0.3s;
+    position: relative;
+}
+.nav-sub ul li a:hover{
+    color: #1387c1;    
+}
+.nav-sub ul li a::before{
+    content: "";
+    position: absolute;
+    height: 2px;
+    width: 0px;
+    bottom: -6px;
+    left: 0;
+    background-color: #1387c1;
+    transition: 0.3s;    
+}
+.nav-sub ul li a:hover::before{
+    width: 25px;
+}
+.nav-sub ul li .home {
+    color: #1387c1;
+}
+.nav-sub ul li .home::before {
+    content: "";
+    position: absolute;
+    width: 25px;
+    height: 2px;
+    background-color: #1387c1;
+    left: 0;
+    bottom: -6px;
+}
+.icon{
+    width: 99.9px;
+    height: 24px;
+    padding-right: 15px;
+    display: flex;
+    gap: 4px;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;    
+}
+.icon-sub{
+    color: rgba(255, 255, 255, 0.479);    
+}
+.icon-sub:hover{
+    color: #fff;
+    transition: 0.3s;
+}
+.main{
+    width: 1326px;
+    height: 668.734px;
+    box-sizing: border-box;
+    background-color: #101a20;       
+    padding: 80px 0px;
+    display: flex;
+    position: relative;
+    border-bottom: 1px solid #343a40;
+}
+.main-sub{
+    width: 1140px;
+    height: 532.734px; 
+    padding-left: 60px;       
+    margin-left: auto;
+    margin-right: auto;    
+}
+.box1{
+    width: 546px;
+    /* height: 134.38px; */
+    color: #ffffff ;
+    font-size: 3.5rem;
+    font-weight: 700;
+    line-height: 1.2; 
+    font-family: "Raleway", sans-serif;     
+}
+.box1-sub{
+    width: 546px;
+     color: #ffffff ;
+    font-size: 3.5rem;
+    font-weight: 700;     
+    font-family: "Raleway", sans-serif; 
+    margin-bottom: 2.5rem;
+    color: #00a6eb;
+}
+.box2{
+    width: 546px;
+    height: 28.797px;
+    color: #ffffff;
+    font-size: 22px;
+    font-family: "Raleway", sans-serif;
+
+}
+.box3{
+    width: 546px;
+    height: 112.562px;
+   font-size: 1.1rem;
+    line-height: 1.6;
+    margin-top: 2.5rem;
+    color: rgba(255, 255, 255, 0.479);
+    font-family: "Raleway", sans-serif; 
+}
+.box4{
+    width: 546px;
+    height: 52px;
+    margin-top: 2.5rem;
+    display: flex;
+    gap: 20px;
+}
+.box4-sub{
+    /* width: 102px; */
+    height: 24px;
+    border-radius: 30px;
+    padding: 12px 30px;
+    background-color: #1387c1;
+    color: #ffffff;
+    font-family: "Raleway", sans-serif;
+    font-weight: 700;
+    line-height: 24px;
+}
+.box4-sub:hover{
+    transform: translateY(-3px);
+    transition: 0.5s;
+    background-color: #1387c1d2;   
+}
+.box4-sub1{
+    
+    height: 24px;
+    border-radius: 30px;
+    padding: 12px 30px;   
+    background-color: #141f26;
+    border: 2px solid #1387c1;
+    color: #ffffff;
+    font-family: "Raleway", sans-serif;
+    font-weight: 700;
+    line-height: 24px;
+     color: #1387c1;
+}
+.box4-sub1:hover{
+    transform: translateY(-3px);
+    transition: 0.5s;
+}
+.box5{
+    width: 546px;
+    height: 45px;
+    margin-top: 2.5rem;
+    display: flex;
+    gap: 15px;  
+
+}
+.box5-sub{
+    width: 45px;
+    height: 45px;
+    background: #39678359;
+    border-radius: 50%;
+    color: #fff !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;    
+    font-size: 1.2rem;
+    transition: all 0.3s ease;
+}
+.box5-sub:hover{
+     transform: translateY(-3px);    
+    transition: 0.5s;
+    background-color: #1387c1;
+}
+.main-sub2{
+    width: 446px;
+    height: 450px;
+    margin-top: 24px 30px;
+    position: absolute;
+    right: 100px;
+    border-radius: 25px;
+    overflow: hidden;
+    border: 1px solid #ddd;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+     transition: transform 0.5s ease;
+}
+.main-sub2:hover{
+    transform: scale(0.9);    
+}
+.cont{
+    width: auto;
+    height: 36px;
+    padding: 15px 20px;
+    background: #141f26;;
+    color: #fff;   
+    border: 1px solid #ddd;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+    position: absolute;
+    right: 55px;
+    top: 20%;
+    animation: move 4s ease-in-out infinite;
+    display: flex;
+    gap: 10px;
+    border-radius: 25px;
+    align-items: center;
+    justify-content: center;
+    
+}
+@keyframes move{
+     0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(10px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+.cont2{    
+    width: auto;
+    height: 36px;
+    padding: 15px 20px;
+    background: #141f26;;
+    color: #fff;   
+    border: 1px solid #ddd;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+    position: absolute;
+    right: 75px;
+    top: 55%;
+    animation: next 2s ease-in-out infinite;
+    display: flex;
+    gap: 10px;
+    border-radius: 25px;
+    align-items: center;
+    justify-content: center;
+}
+@keyframes next{
+     0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+.cont3{
+     width: auto;
+    height: 36px;
+    padding: 15px 20px;
+    background: #141f26;;
+    color: #fff;   
+    border: 1px solid #ddd;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+    position: absolute;
+    right: 37%;
+    top: 50%;
+    animation: new 2s ease-in-out infinite;
+    display: flex;
+    gap: 10px;
+    border-radius: 25px;
+    align-items: center;
+    justify-content: center;
+
+}
+@keyframes new{
+     0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(10px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+.footer{
+    width: 1326px ;
+    height: 110.5px;
+    padding: 40px 0px;
+    background-color:  #101a20;  
+    align-items: center;
+    justify-content: center;
+}
+.f1{
+    width: 100%;
+    height: 21px;
+    margin-bottom: 14px;
+    font-size: 14px;
+    color: #fff;
+    font-family: "Roboto", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";;
+    text-align: center;
+}
+.f2{
+    width: 100%;
+    height: 40px;
+    margin-top: 20px;
+    display: flex;
+    gap: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+  
+}
+.licon{
+     width: 45px;
+    height: 45px;
+    background: #39678359;
+    border-radius: 50%;
+    color: #fff !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;    
+    font-size: 1.2rem;
+    transition: all 0.3s ease;
+}
+.licon:hover{
+    background-color: #1387c1;
+    color: #1387c1;
+}
+.f3{
+     width: 100%;
+    height: 21px;
+    margin-bottom: 14px;
+    font-size: 14px;
+    color: #fff;
+    font-family: "Roboto", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";;
+    text-align: center;
+}
+
