@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="myweb2.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <title>myweb2</title>
+</head>
+<body>
+
+                                             <!-- header -->
+    <div class="container_flud border-bottom">
+      <div class="container font">
+          <div class="row py-2 size flex-nowrap ">
+          <div class="col border-end sm-0 md-2 lg-2 sm-6 hov">
+           <i class="fa-solid fa-map-location hov"></i>
+           <span>Find a store</span>
+          </div>
+
+          <div class="col size sm-6 hov">
+            <i class="fa-solid fa-headset"></i>
+           <span>Support</span>
+           </div>
+
+         <div class="col-8 size text-end">
+          <span style="color: #0d9488;">Free delivery on orders over $75</span>
+         </div>
+         </div>
+      </div>
+   </div>
+
+   <div class="container-fluid border-bottom d-flex justify-content-between ">
+      <div class="container">
+           <div class="row py-4 align-items-center">
+             <!-- Logo -->
+             <div class="col hov col-12 col-md-4 text-center text-md-start mb-3 mb-md-0">
+               <i style="font-size: 24px; color: #0d9488;" class="fa-solid fa-cart-shopping"></i>
+               <span style="font-size: 24px;">ShopWise</span>
+             </div>
+
+             <div class="col col-12 col-md-4 text-center text-md-start mb-3 mb-md-0">
+                <form class="d-flex">
+                   <input class="form-control col-6" type="search" placeholder="Search" aria-label="Search" >
+                   <button class="btn btn-outline-success ms-2" type="submit" >Search</button>
+                </form>
+             </div>
+             <div class="col text-end  position-relative">
+                 <i style="font-size: 24px;" class="fa-regular fa-circle-user hov "></i>                               
+                
+                 <i  style="font-size: 24px;" class="fa-regular fa-heart hov ms-3"></i>
+                  <span style="background-color: #0d9488;" class="position-absolute top-1 start-85 translate-middle badge rounded-pill small-badge">
+                   4+
+                 </span>                  
+
+                 <i style="font-size: 24px;" class="fa-solid fa-bag-shopping hov ms-3"></i>
+                 <span style="background-color: #0d9488;" class="position-absolute top-1 start-90 translate-middle badge rounded-pill  small-badge">
+                   3+                 
+                 </span> 
+             </div>
+           </div>
+      </div>    
+   </div>
+
+
+                                      <!-- navbar -->
+                                       
+                                      
+   <div class="container_flud border-bottom ">
+      <div class="container">
+             <ul class="nav font2 d-flex  align-content-center justify-content-between fw-bold ">
+                <li class="nav-item col-12 col-md-auto">
+                 <a class="nav-link " aria-current="page" href="#" style="color: #0d9488;">Home</a>
+               </li>
+               <li class="nav-item col-12 col-xl-auto">
+                <a class="nav-link" href="#">About</a>
+               </li>
+              <li class="nav-item col-12 col-xl-auto">
+                <a class="nav-link" href="#">Category</a>
+              </li>
+             <li class="nav-item col-12 col-xl-auto">
+                <a class="nav-link " href="#" tabindex="-1" >Product Details</a>
+             </li>
+             <li class="nav-item col-12 col-xl-auto">
+                <a class="nav-link" href="#">Cart</a>
+               </li>
+
+               <li class="nav-item dropdown col-12 col-xl-auto">
+                  <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" role="button" aria-expanded="false">Dropdown</a>
+                  <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="#">Dropdown1</a></li>
+                    <li><a class="dropdown-item" href="#">Dropdown2</a></li>                   
+                    <li><a class="dropdown-item" href="#">Dropdown3</a></li>                    
+                    <li><a class="dropdown-item" href="#">Dropdown4</a></li>
+                  </ul>
+              </li>
+
+               <li class="nav-item col-12 col-xl-auto">
+                <a class="nav-link" href="#">Megamenu1 <i class="fa-solid fa-caret-down"></i> </a>
+
+                        <!-- Megamenu1 -->
+               <div class="container mega_menu" style="color: #0d9488;">
+
+                     <ul class="nav border-bottom py-2">
+                         <li class="nav-item">
+                           <a class="nav-link " aria-current="page" href="#">Featured</a>
+                         </li>
+                         <li class="nav-item">
+                           <a class="nav-link" href="#">New Arrivals</a>
+                         </li>
+                         <li class="nav-item">
+                           <a class="nav-link" href="#">Sale</a>
+                         </li>
+                         <li class="nav-item">
+                           <a class="nav-link " href="#" tabindex="-1" aria-disabled="true">Categories</a>
+                         </li>
+                    </ul>
+
+                           <div class=" d-flex col-12 ">
+                              <div class="card" style="width: 18rem;">
+                                    <img src="https://bootstrapmade.com/content/demo/ShopWise/assets/img/product/product-1.webp" class="card-img-top"          alt="...">
+                                    <div class="card-body">
+                                      <h5 class="card-title">Premium Bages</h5>
+                                      <p class="card-text"> $29.99</p>
+                                      <a href="#" class="btn" style="background-color: #0d9488;">View product</a>
+                                  </div>
+                               </div>
+         
+                                <div class="card" style="width: 18rem;">
+                                    <img src="https://bootstrapmade.com/content/demo/ShopWise/assets/img/product/product-2.webp" class="card-img-top"          alt="...">
+                                    <div class="card-body">
+                                      <h5 class="card-title">wooden chair</h5>
+                                      <p class="card-text">$18</p>
+                                      <a href="#" class="btn" style="background-color: #0d9488;">View product</a>
+                                   </div>
+                                </div>
+         
+                                <div class="card" style="width: 18rem;">
+                                    <img src="https://bootstrapmade.com/content/demo/ShopWise/assets/img/product/product-3.webp" class="card-img-top"          alt="...">
+                                   <div class="card-body">
+                                      <h5 class="card-title">Glasses</h5>
+                                       <p class="card-text">$12</p>
+                                       <a href="#" class="btn" style="background-color: #0d9488;">View product</a>
+                                   </div>
+                                </div>
+         
+                                <div class="card" style="width: 18rem;">
+                                      <img src="https://bootstrapmade.com/content/demo/ShopWise/assets/img/product/product-4.webp" class="card-img-top"          alt="...">
+                                     <div class="card-body">
+                                       <h5 class="card-title">T Shirt for Men</h5>
+                                       <p class="card-text">$4</p>
+                                       <a href="#" class="btn" style="background-color: #0d9488;">View product</a>
+                                     </div>  
+                                </div>
+                           </div>                   
+               </div>                                
+               </li>
+
+                                              <!-- megamanu2 -->
+               <li class="nav-item col-12 col-xl-auto">
+                <a class="nav-link" href="#">Megamenu2 <i class="fa-solid fa-caret-down"></i></a>
+
+                 <div class="container mega_menu" style="color: #0d9488;">
+                     <ul class="nav border-bottom py-2 d-flex justify-content-center">
+                         <li class="nav-item ">
+                           <a class="nav-link " aria-current="page" href="#">WOMEN</a>
+                         </li>
+                         <li class="nav-item">
+                           <a class="nav-link" href="#">MAN</a>
+                         </li>
+                         <li class="nav-item">
+                           <a class="nav-link" href="#">KIDS</a>
+                         </li>                         
+                    </ul>
+
+                    <div class="container border-bottom">
+                         <div class="row">
+                           <div class="col pt-4">
+                                 <span style="font-size: 16px; font-weight: 600; color: #10243d;">Clothing</span> 
+                              <div class="col border-top py-2 megacol">Shirts & Tops</div>
+                                 <div class="col py-2 megacol ">Coats & Outerwear</div>
+                                 <div class="col py-2 megacol ">Underwear</div>
+                                 <div class="col py-2 megacol ">Sweatshirts</div>
+                                 <div class="col py-2 megacol ">Dresses</div>
+                                 <div class="col py-2 megacol ">Swimwear</div>
+                                 <div class="col py-2 megacol ">View all</div>                             
+                           </div>
+
+                           <div class="col pt-4">
+                              <span style="font-size: 16px; font-weight: 600; color: #10243d;">Shoes</span>                             
+                              <div class="col border-top py-2 megacol">Boots</div>
+                                 <div class="col py-2 megacol "> Sandals</div>
+                                 <div class="col py-2 megacol ">Heels</div>
+                                 <div class="col py-2 megacol ">Loafers</div>
+                                 <div class="col py-2 megacol ">Slippers</div>
+                                 <div class="col py-2 megacol ">Oxfords</div>
+                                 <div class="col py-2 megacol ">View all</div>                             
+                           </div> 
+
+                            <div class="col pt-4">
+                              <span style="font-size: 16px; font-weight: 600; color: #10243d;">  Accessories</span>                             
+                              <div class="col border-top py-2 megacol">Handbags</div>
+                                 <div class="col py-2 megacol">Eyewear</div>
+                                 <div class="col py-2 megacol">Hats</div>
+                                 <div class="col py-2 megacol">Watches</div>
+                                 <div class="col py-2 megacol">Jewelry</div>
+                                 <div class="col py-2 megacol">Belts</div>
+                                 <div class="col py-2 megacol">View all</div>                             
+                           </div> 
+
+                            <div class="col pt-4">   
+                               <span style="font-size: 16px; font-weight: 600; color: #10243d;">Specialty Sizes</span>                                
+                              <div class="col border-top py-2 megacol">Plus Size</div>
+                                 <div class="col py-2 megacol">Petite</div>
+                                 <div class="col py-2 megacol">Petite</div>
+                                 <div class="col py-2 megacol">Narrow Shoes</div>                                                           
+                           </div>    
+
+                           <div class="col border-bottom py-3 mt-5">
+                               <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmsijCVWwrxUlcVtdOX0aihzWeHozFPG8VQk8B1cenSA&s=10" width="300px">
+                           </div>
+                         </div>
+                   </div>
+                   
+
+                   
+
+                           
+               </div>                   
+                                
+               </li>
+
+               <li class="nav-item col-12 col-xl-auto">
+                <a class="nav-link" href="#">Contact</a>
+               </li>
+               
+           </ul>
+      </div>
+   </div>
+
+                                       <!-- main contain one -->
+
+<div style="background-color:#f4f7f6 ;">                                        <!-- column one -->
+     <div class="container" style="background-color: #f4f7f6;">
+        <div class="row justify-content-center">
+             <div class="col  col-12 col-sm-12 col-md-6 mt-5 text-center text-md-start ">
+                 <div>
+                      <span class=" fw-semibold fs-6 py-1 px-3  rounded-pill font" style="background-color: #99dfd938; color: #0d9488; border: 1px solid #0d94896c;" >Curated Selection </span>
+                 </div>
+                 <h1 class="mt-3 fs-1 fw-semiolde fontfam">Discover What Defines Modern Living</h1>
+                  <p class="mt-4  font fs-5" style="color: #5a6577;">Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae. Donec velit neque, auctor sit amet aliquam vel.</p>
+                 <div class=" gap-3 mt-4 d-flex flex-column flex-xl-row gap-3 gap-xl-4">
+                      <span href="#" class="btn fw-bold rounded-2 py-2 px-4 fw-normal" style="background-color: #0d9488; color: #f4f7f6;" >Browser Items</span>
+                       <span class="rounded-2 py-2 px-4 " style="border: 1px solid; color: #5a6577; cursor: pointer; font-weight: 600;">
+                        <i class="fa-solid fa-arrow-right"></i> See ALL Categories</span>
+                 </div>
+
+                 <div class="mt-5">
+                     <div class="d-flex flex-column flex-xl-row gap-3 gap-xl-4">
+                          <span style="color:#5a6577;" ><i class="fa-regular fa-truck me-1"></i> Free Shipping</span>
+                          <span  style="color:#5a6577;"> <i class="fa-solid fa-shield me-1"></i>Verified Quality</span>
+                          <span  style="color:#5a6577;"><i class="fa-solid fa-reply me-1"></i>Easy Returns</span>
+                          <span  style="color:#5a6577;"><i class="fa-regular fa-comment-dots "></i>24/7 Support</span>
+                     </div>
+                 </div>
+             </div>
+                                                        <!-- column two -->
+
+             <div class="col col-12 col-sm-12 col-md-6">
+                  <div class="row d-flex  ">
+                      <div class="col-5 mt-5 rounded-2 hov2 col-12 col-xl-auto" style="background-color: #ffffff;">
+                          <div class="card border-0" style="width: 14rem;">
+                              <img src="https://bootstrapmade.com/content/demo/ShopWise/assets/img/product/product-6.webp" class="card-img-top d-block mx-auto" alt="black bag">
+                              <div class="card-body">
+                                <h5 class="card-title fw-semiolde fontfam ">Precision Audio Hub</h5>
+                               <span style="color: #0d9488; font-size: 20px;">$219</span>
+                               <span class="text-decoration-line-through ms-2">$299</span>
+                              
+                              </div>
+                          </div>
+                      </div>
+
+                         <div class="col-5  mt-5 ms-4 rounded-2 overflow-hidden col-12 col-xl-auto" style="background-color: #ffffff; border: 1px solid #0d9488 ;">
+                          <div class="card border-0 hov2" style="width: 14rem;">
+                              <img src="https://bootstrapmade.com/content/demo/ShopWise/assets/img/product/product-3.webp" 
+                              class="card-img-top mx-auto"   alt="gogels">
+                              <div class="card-body">
+                                <h5 class="card-title fw-semiolde fontfam ">Smart Wearable Pro</h5>
+                               <span style="color: #0d9488; font-size: 20px;">$159</span>
+                               <span class="text-decoration-line-through ms-2">$299</span>
+                              
+                              </div>
+                          </div>
+                      </div>  
+                      
+                      <div class="col-12 mb-5">
+                          <div class="card mt-4 hov2" style="max-width: 540px;">
+                               <div class="row g-0">
+                                 <div class="col-md-4">
+                                   <img src="https://bootstrapmade.com/content/demo/ShopWise/assets/img/product/product-10.webp" class="img-fluid rounded-start" alt="...">
+                                 </div>
+                                 <div class="col-md-8">
+                                   <div class="card-body">
+                                     <h5 class="card-title">Essential Daily Companion</h5>
+                                     <p class="card-text">Proin eget tortor risus. Vivamus magna justo, lacinia eget consectetur sed, convallis at tellus curabitur.</p>
+                                      <span style="color: #0d9488; font-size: 20px;">$99</span>
+                                      <span class="text-decoration-line-through ms-2">$159</span>                                     
+                                   </div>
+                                 </div>
+                               </div>
+                           </div>
+                      </div>                      
+                  </div>
+             </div>
+        </div>
+     </div> 
+   </div>  
+
+  <div class="container mt-5">
+  <div class="row align-items-stretch">
+    <div class="col col-6 rds overflow-hidden col-12 col-sm-12 col-md-6 mt-5">
+        <img src="https://bootstrapmade.com/content/demo/ShopWise/assets/img/product/product-showcase-2.webp" width="100%" height="100%">     
+    </div>
+                                        <!-- column two -->
+    <div class="col rds px-5 col-12 col-sm-12 col-md-6 mt-5 text-center text-md-start" style="border: 1px solid #5a6577;">
+       <div class="mt-5">
+           <span class=" fw-semibold fs-6 py-1 px-3  rounded-pill font" style="background-color: #99dfd938; color: #0d9488; border: 1px solid #0d94896c;" >New Season </span>
+       </div>
+        <h1 class="mt-4 fs-1 fw-semiolde fontfam">Winter Lookbook</h1>
+        <p class="mt-4  font fs-5" style="color: #5a6577;">Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae ultricies eget.</p>
+        <div class="mt-4">
+          <p class="font fs-5" style="color: #5a6577;"><i class="fa-regular fa-circle-check color me-2"></i>Curated seasonal selections</p>
+          <p class="font fs-5" style="color: #5a6577;"> <i class="fa-regular fa-circle-check color me-2">            
+          </i>Exclusive online availability</p>
+          <p class="font fs-5" style="color: #5a6577;"><i class="fa-regular fa-circle-check color me-2"></i>Complimentary shipping included</p>
+        </div>
+        <span href="#" class="btn fw-bold rounded-2 py-2 px-4 fw-normal mt-4 mb-4 hov3" style="background-color: #0d9488; color: #f4f7f6;">
+        Explore Collection <i class="fa-solid fa-arrow-right"></i></span>                
+    </div>    
+  </div>
+</div> 
+
+                                                   <!-- cards -->
+ 
+ <div class="container mt-5">
+    <div class="row gap-5 d-flex justify-content-center">
+        <div class="card col-3 hov5 overflow-hidden col-12 col-sm-12 col-md-12" style="width: 14rem;">
+              <img src="https://bootstrapmade.com/content/demo/ShopWise/assets/img/product/product-m-8.webp"
+               class="card-img-top" alt="man width jacket">
+              <div class="card-body">
+              <h5 class="card-title fs-6 fontfam" style="font-size: 16px;">Modern Menswear</h5>
+              <p class="card-text font" style="color: #5a6577; font-size: 13px;">245 products</p>
+              <h5 class="color hov4 font">View All <i class="fa-solid fa-arrow-right"></i></h5>
+            </div>
+       </div>
+
+       <div class="card col-3 hov5 overflow-hidden col-12 col-sm-12 col-md-12" style="width: 14rem;">
+              <img src="https://bootstrapmade.com/content/demo/ShopWise/assets/img/product/product-f-12.webp"
+               class="card-img-top " alt="girl width shots">
+              <div class="card-body">
+              <h5 class="card-title fs-6 fontfam" style="font-size: 16px;">Everyday Essentials</h5>
+              <p class="card-text font" style="color: #5a6577; font-size: 13px;">189 products</p>
+              <h5 class="color hov4 font">View All <i class="fa-solid fa-arrow-right"></i></h5>
+            </div>
+       </div>
+
+        <div class="card col-3 hov5 overflow-hidden col-12 col-sm-12 col-md-12" style="width: 14rem;">
+              <img src="https://bootstrapmade.com/content/demo/ShopWise/assets/img/product/product-f-3.webp"
+               class="card-img-top " alt="girl width shots">
+              <div class="card-body">
+              <h5 class="card-title fs-6 fontfam" style="font-size: 16px;">Beauty Rituals</h5>
+              <p class="card-text font" style="color: #5a6577; font-size: 13px;">112 products</p>
+              <h5 class="color hov4 font">View All <i class="fa-solid fa-arrow-right"></i></h5>
+            </div>
+       </div>
+
+        <div class="card col-3 hov5 overflow-hidden col-12 col-sm-12 col-md-12" style="width: 14rem;">
+              <img src="https://bootstrapmade.com/content/demo/ShopWise/assets/img/product/product-m-11.webp"
+               class="card-img-top " alt="girl width shots">
+              <div class="card-body">
+              <h5 class="card-title fs-6 fontfam" style="font-size: 16px;">Travel Gear</h5>
+              <p class="card-text font" style="color: #5a6577; font-size: 13px;">327 products</p>
+              <h5 class="color hov4 font">View All <i class="fa-solid fa-arrow-right"></i></h5>
+            </div>
+       </div>
+
+       
+
+    
+
+
+
+
+    </div>
+ </div>     
+ 
+                                                  <!-- best sellers -->
+
+<div class="container" style="padding-top: 150px;">
+    <div class="row d-flex justify-content-center">
+           <h2 class="text-center fw-bold fontfam" style="color: #10243d;">Best Sellers</h2>
+           <p class="font fs-5 text-center mt-3" style="color: #5a6577;">Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
+    </div>
+</div>                                                  
+
+<div class="container mt-5 ">
+    <div class="row gap-5 d-flex justify-content-center">
+        <div class="card col-3 hov5 overflow-hidden col-12 col-sm-12 col-md-12 pos cursor-pointer" style="width: 14rem;">
+               <span class=" w-75 fw-semibold fs-6 py-1 px-3 mt-4  rounded-pill font" style="background-color: #99dfd938; color: #0d9488; border: 1px solid #0d94896c;" >Limited Edition </span>
+                 <div class="icons">
+                   <i class="fa-regular fa-heart"></i>
+                 </div>
+                  <div class="icons2">
+                   <i class="fa-regular fa-eye"></i>
+                 </div>
+              <img src="https://bootstrapmade.com/content/demo/ShopWise/assets/img/product/product-5.webp"
+               class="card-img-top" alt="">
+              <div class="card-body">
+              <h5 class="card-title fw-semibold font d-flex justify-content-between" style="color: #5a6577;"> Premium Collection
+                <span><i class="fa-solid fa-star star"></i>4.2(24)</span>
+              </h5>
+              <p class="card-text fontfam mt-3 hov6" style="color: #10243d;">Donec sollicitudin molestie malesuada viverra</p>
+              <span><i class="fa-solid fa-circle text-primary cursor-pointer"></i></span>
+              <span><i class="fa-solid fa-circle cursor-pointer"></i></span>
+              <span><i class="fa-solid fa-circle text-danger"></i></span>              
+            </div>
+             <div class="card-footer bg-transparent border-success d-flex justify-content-between">
+               <span class="fs-4 fw-bold" style="color: black;">$149.00</span> 
+               <span><i class="fa-solid fa-bag-shopping fs-2  color"></i></span>
+             </div>
+          </div>
+
+           <div class="card col-3 hov5 overflow-hidden col-12 col-sm-12 col-md-12 pos cursor-pointer" style="width: 14rem;">
+               <span class=" w-50  fw-semibold fs-6 py-1 px-3 mt-4 text-danger border border-danger  rounded-pill font">25% Off </span>
+                 <div class="icons">
+                   <i class="fa-regular fa-heart"></i>
+                 </div>
+                  <div class="icons2">
+                   <i class="fa-regular fa-eye"></i>
+                 </div>
+              <img src="https://bootstrapmade.com/content/demo/ShopWise/assets/img/product/product-8.webp"
+               class="card-img-top" alt="">
+              <div class="card-body">
+              <h5 class="card-title fw-semibold font d-flex justify-content-between" style="color: #5a6577;"> Best Seller
+                <span><i class="fa-solid fa-star star"></i>4.7(58)</span>
+              </h5>
+              <p class="card-text fontfam mt-3 hov6" style="color: #10243d;">Pellentesque in ipsum lacinia orci rutrum</p>
+              <span><i class="fa-solid fa-circle text-dark "></i></span>
+              <span><i class="fa-solid fa-circle text-warning"></i></span>
+              <span><i class="fa-solid fa-circle text-success"></i></span>              
+            </div>
+             <div class="card-footer bg-transparent border-success d-flex justify-content-between">
+               <span class="fs-4 fw-bold" style="color: black;">$165.00</span> 
+               <span><i class="fa-solid fa-bag-shopping fs-2  color"></i></span>
+             </div>
+          </div>
+
+          <div class="card col-3 hov5 overflow-hidden col-12 col-sm-12 col-md-12 pos cursor-pointer" style="width: 14rem;">
+               <span class=" w-50  fw-semibold fs-6 py-1 px-3 mt-4 text-secodary border border-secondary  rounded-pill font">25% Off </span>
+                 <div class="icons">
+                   <i class="fa-regular fa-heart"></i>
+                 </div>
+                  <div class="icons2">
+                   <i class="fa-regular fa-eye"></i>
+                 </div>
+              <img src="https://bootstrapmade.com/content/demo/ShopWise/assets/img/product/product-11.webp"
+               class="card-img-top" alt="">
+              <div class="card-body">
+              <h5 class="card-title fw-semibold font d-flex justify-content-between" style="color: #5a6577;"> New Arrival
+                <span><i class="fa-solid fa-star star"></i>3.8(12)</span>
+              </h5>
+              <p class="card-text fontfam mt-3 hov6" style="color: #10243d;">Quisque velit nisi pretium ut lacinia</p>
+              <span><i class="fa-solid fa-circle text-success "></i></span>
+              <span><i class="fa-solid fa-circle text-secodary"></i></span>
+              <span><i class="fa-solid fa-circle text-warning"></i></span>            
+            </div>
+             <div class="card-footer bg-transparent border-success d-flex justify-content-between">
+               <span class="fs-4 fw-bold" style="color: black;">$89.00</span> 
+               <span><i class="fa-solid fa-bag-shopping fs-2  color"></i></span>
+             </div>
+          </div>
+
+          <div class="card col-3 hov5 overflow-hidden col-12 col-sm-12 col-md-12 pos cursor-pointer" style="width: 14rem;">
+               <span class=" w-50  fw-semibold fs-6 py-1 px-3 mt-4 text-danger border border-danger  rounded-pill font">Trending </span>
+                 <div class="icons">
+                   <i class="fa-regular fa-heart"></i>
+                 </div>
+                  <div class="icons2">
+                   <i class="fa-regular fa-eye"></i>
+                 </div>
+              <img src="https://bootstrapmade.com/content/demo/ShopWise/assets/img/product/product-2.webp"
+               class="card-img-top" alt="">
+              <div class="card-body">
+              <h5 class="card-title fw-semibold font d-flex justify-content-between" style="color: #5a6577;"> Editor's Pick
+                <span><i class="fa-solid fa-star star"></i>4.9(71)</span>
+              </h5>
+              <p class="card-text fontfam mt-3 hov6" style="color: #10243d;">Sed porttitor lectus nibh vivamus magna</p>
+              <span><i class="fa-solid fa-circle text-danger "></i></span>
+              <span><i class="fa-solid fa-circle text-success"></i></span>
+              <span><i class="fa-solid fa-circle text-primary"></i></span>            
+            </div>
+             <div class="card-footer bg-transparent border-success d-flex justify-content-between">
+               <span class="fs-4 fw-bold" style="color: black;">$199.00 </span> 
+               <span><i class="fa-solid fa-bag-shopping fs-2  color"></i></span>
+             </div>
+          </div>
+     </div>      
+</div>   
+
+
+                                                 <!-- last section -->
+
+<div class="container  border-bottom  " style="padding-top: 150px;">
+   <div class="row d-flex justify-content-center">
+      <div class="col">
+        <span class="fontfam color" style="font-size: 16px;"><i class="fa-solid fa-fire color fs-2"></i>Trending Now</span>
+        <span class="fontfam ms-4"><i class="fa-solid fa-award fs-2"></i>Highest Rated</span>
+        <span class="fontfam ms-4"><i class="fa-regular fa-bookmark fs-2"></i>Hand-picked</span>
+      </div>
+   </div>
+</div> 
+<div class="container mt-5">
+    <div class="row">
+         <div class="col-12 col-md-4">
+             <div class="card  hov5 overflow-hidden  pos cursor-pointer">
+                 <img src="https://bootstrapmade.com/content/demo/ShopWise/assets/img/product/product-1.webp" class="card-img-top" alt="...">
+                  <div class="icons3">
+                   <i class="fa-regular fa-heart"></i>
+                 </div>
+                  <div class="icons4">
+                   <i class="fa-regular fa-eye"></i>
+                 </div>
+                  <div class="icons5">
+                     <i class="fa-solid fa-bag-shopping"></i>
+                 </div>
+                 
+                 <div class="card-body">
+                 <h5 class="card-title fs-6 fw-bold"><i class="fa-solid fa-star star"></i>4.5 <span style="color: #5a6577;">(31)</span></h5>
+                  <p class="card-text fs-6 fw-semibold hov6" style="color: #10243d;">Handcrafted Tote</p>
+                 <p class="card-text fs-4 fw-bold" style="color: #5a6577;"><small class="text-muted">$92.00</small></p>
+                </div>
+             </div>
+         </div>
+
+         <div class="col-12 col-md-4">
+                 <div class="card  hov5 overflow-hidden  pos cursor-pointer">
+                 <img src="https://bootstrapmade.com/content/demo/ShopWise/assets/img/product/product-3.webp" class="card-img-top" alt="...">
+                  <div class="icons3">
+                   <i class="fa-regular fa-heart"></i>
+                 </div>
+                  <div class="icons4">
+                   <i class="fa-regular fa-eye"></i>
+                 </div>
+                  <div class="icons5">
+                     <i class="fa-solid fa-bag-shopping"></i>
+                 </div>
+                 
+                 <div class="card-body">
+                 <h5 class="card-title fs-6 fw-bold"><i class="fa-solid fa-star star"></i>5.0 <span style="color: #5a6577;">(53)</span></h5>
+                  <p class="card-text fs-6 fw-semibold hov6" style="color: #10243d;">Sapphire Stud Set</p>
+                 <p class="card-text fs-4 fw-bold" style="color: #5a6577;"><small class="text-muted">$92.00</small></p>
+                </div>
+             </div>
+         </div>
+
+         <div class="col-12 col-md-4">
+              <div class="card  hov5 overflow-hidden pos cursor-pointer">
+                 <img src="https://bootstrapmade.com/content/demo/ShopWise/assets/img/product/product-5.webp" class="card-img-top" alt="...">
+                  <div class="icons3">
+                   <i class="fa-regular fa-heart"></i>
+                 </div>
+                  <div class="icons4">
+                   <i class="fa-regular fa-eye"></i>
+                 </div>
+                  <div class="icons5">
+                     <i class="fa-solid fa-bag-shopping"></i>
+                 </div>
+                 
+                 <div class="card-body">
+                 <h5 class="card-title fs-6 fw-bold"><i class="fa-solid fa-star star"></i>4.0 <span style="color: #5a6577;">(22)</span></h5>
+                  <p class="card-text fs-6 fw-semibold hov6" style="color: #10243d;">Cotton Weave Top</p>
+                 <p class="card-text fs-4 fw-bold" style="color: #5a6577;"><small class="text-muted">$49.00</small></p>
+                </div>
+             </div>
+         </div>
+
+          <div class="col-12 col-md-4 mt-3">
+              <div class="card  hov5 overflow-hidden  pos cursor-pointer">
+                 <img src="https://bootstrapmade.com/content/demo/ShopWise/assets/img/product/product-10.webp" class="card-img-top" alt="...">
+                  <div class="icons3">
+                   <i class="fa-regular fa-heart"></i>
+                 </div>
+                  <div class="icons4">
+                   <i class="fa-regular fa-eye"></i>
+                 </div>
+                  <div class="icons5">
+                     <i class="fa-solid fa-bag-shopping"></i>
+                 </div>
+                 
+                 <div class="card-body">
+                 <h5 class="card-title fs-6 fw-bold"><i class="fa-solid fa-star star"></i>4.7 <span style="color: #5a6577;">(34)</span></h5>
+                  <p class="card-text fs-6 fw-semibold hov6" style="color: #10243d;">Woven Crossbody Pouch</p>
+                 <p class="card-text fs-4 fw-bold" style="color: #5a6577;"><small class="text-muted">$68.00</small></p>
+                </div>
+             </div>
+         </div>
+    </div>
+   
+</div>                                                 
+
+                                                     <!-- footer -->
+      
+<div class="container-fluid mt-5 py-5" style="background-color: #112946; color: #ffffff;">
+    <div class="container py-3" style="background-color: #203856;">
+        <div class="row">
+            <div class="col">
+                 <span class=" fw-semibold fs-6 py-1 px-3 ms-4 rounded-pill font text-nowrap" style="background-color: #99dfd938; color: #12f1df; border: 1px solid #0d94896c;"><i class="fa-solid fa-bolt star me-1"></i>Flash Sale — Up to 60% Off</span>
+                 <h3 class="fontfam mt-4 fw-bold ms-4">Exclusive Offers Just for You</h3>
+                 <p class="mt-4 font fs-4 ms-4" style="color: #a1b8df;">Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Don't miss these limited-time savings.</p>
+            </div>
+            <div class="col text-center align-content-center">
+                <span style="color: #a1b8df; font-size: 24px; font-weight: 700;"><i class="fa-solid fa-hourglass"></i>Ends In:</span>
+                <div class="d-flex gap-3 mt-3">
+                  <div style="border: 1px solid #ffffff; border-radius: 15px;" class="p-3">
+                     <div class="fw-bold fs-3">112</div>
+                     <div class="font">Days</div>
+                  </div>
+
+                  <div style="border: 1px solid #ffffff; border-radius: 15px;" class="p-3">
+                     <div class="fw-bold fs-3">3</div>
+                     <div class="font">Hours</div>
+                  </div>
+
+                  <div style="border: 1px solid #ffffff; border-radius: 15px;" class="p-3">
+                     <div class="fw-bold fs-3">45</div>
+                     <div class="font">Minutes</div>
+                  </div>
+
+                  <div style="border: 1px solid #ffffff; border-radius: 15px;" class="p-3">
+                     <div class="fw-bold fs-3">21</div>
+                     <div class="font">Seconds</div>
+                  </div>                    
+                </div>
+            </div>
+            <div class="col align-content-center ">
+              <div class="d-flex flex-wrap gap-3 mt-4">
+                   <div href="#" class="btn fw-bold rounded-2 py-2 px-4 fw-normal hov3" style="background-color: #0d9488; color: #f4f7f6; font-size: 24px;">
+                     Claim offer <i class="fa-solid fa-arrow-right"></i></div> 
+                  <div href="#" class="btn fw-bold rounded-2 py-2 px-4 fw-normal " style="border: 1px solid #ffffff; color: #f4f7f6; font-size: 24px;">
+                  View All Items</div>      
+               </div>   
+            </div>
+        </div>
+    </div>
+
+                              <!-- card -->
+    <div class="container mt-5" >
+       <div class="row d-flex justify-content-center">
+
+          <div class="card hov7  col-12 col-md-4 m-3" style="width: 32rem; background-color: #203856; border: 1px solid #ffffff;">
+              <div class="icons6">
+                   <span class="fw-bold">- 45%</span>
+              </div>
+              <img src="https://bootstrapmade.com/content/demo/ShopWise/assets/img/product/product-6.webp" class="card-img-top" alt="...">
+             <div class="card-body">
+                 <div class="card-title">
+                 <i class="fa-solid fa-star star"></i>
+                 <i class="fa-solid fa-star star"></i>
+                 <i class="fa-solid fa-star star"></i>
+                 <i class="fa-solid fa-star star"></i>
+                 <i class="fa-sharp fa-solid fa-star-half-stroke star"></i>
+                 <span class="fs-5 fw-normal" style="color: #ced4dfbb;">(312)</span>
+                </div>
+                <p class="card-text fw-semibold fs-5 fontfam">Premium Wireless Headphones</p>
+                <div>
+                   <span class="text-decoration-line-through fs-5">$179</span>
+                   <span class="fs-4 color fw-semibold">$98</span>
+                </div>
+                <div class="text-center mt-3">
+                   <div class="btn fw-bold rounded-2 py-2 px-4 fw-normal color hov6"
+                      style="border: 1px solid  #0d9488; font-size: 24px; background-color: #0d94891a; border-radius: 12px !important;">
+                      <i class="fa-solid fa-bag-shopping me-2"></i>Add to Cart
+                   </div>
+                </div>              
+             </div>
+         </div>
+
+          <div class="card hov7  col-12 col-md-4 m-3" style="width: 32rem; background-color: #203856; border: 1px solid #ffffff;">
+              <div class="icons6">
+                   <span class="fw-bold">- 50%</span>
+              </div>
+              <img src="https://bootstrapmade.com/content/demo/ShopWise/assets/img/product/product-11.webp" class="card-img-top" alt="...">
+             <div class="card-body">
+                 <div class="card-title">
+                 <i class="fa-solid fa-star star"></i>
+                 <i class="fa-solid fa-star star"></i>
+                 <i class="fa-solid fa-star star"></i>
+                 <i class="fa-solid fa-star star"></i>
+                 <i class="fa-solid fa-star star"></i>                 
+                 <span class="fs-5 fw-normal" style="color: #ced4dfbb;">(478)</span>
+                </div>
+                <p class="card-text fw-semibold fs-5 fontfam">Smart Fitness Tracker Pro</p>
+                <div>
+                   <span class="text-decoration-line-through fs-5">$120</span>
+                   <span class="fs-4 color fw-semibold">$60</span>
+                </div>
+                <div class="text-center mt-3">
+                   <div class="btn fw-bold rounded-2 py-2 px-4 fw-normal color hov6"
+                      style="border: 1px solid  #0d9488; font-size: 24px; background-color: #0d94891a; border-radius: 12px !important;">
+                      <i class="fa-solid fa-bag-shopping me-2"></i>Add to Cart
+                   </div>
+                </div>              
+             </div>
+         </div>
+
+         <div class="card hov7  col-12 col-md-4 m-3" style="width: 32rem; background-color: #203856; border: 1px solid #ffffff;">
+              <div class="icons6">
+                   <span class="fw-bold">- 35%</span>
+              </div>
+              <img src="https://bootstrapmade.com/content/demo/ShopWise/assets/img/product/product-2.webp" class="card-img-top" alt="...">
+             <div class="card-body">
+                 <div class="card-title">
+                 <i class="fa-solid fa-star star"></i>
+                 <i class="fa-solid fa-star star"></i>
+                 <i class="fa-solid fa-star star"></i>
+                 <i class="fa-solid fa-star star"></i>
+                 <i class="fa-regular fa-star star"></i>                 
+                 <span class="fs-5 fw-normal" style="color: #ced4dfbb;">(189)</span>
+                </div>
+                <p class="card-text fw-semibold fs-5 fontfam">Lightweight Travel Backpack</p>
+                <div>
+                   <span class="text-decoration-line-through fs-5">$210</span>
+                   <span class="fs-4 color fw-semibold">$136</span>
+                </div>
+                <div class="text-center mt-3">
+                   <div class="btn fw-bold rounded-2 py-2 px-4 fw-normal color hov6"
+                      style="border: 1px solid  #0d9488; font-size: 24px; background-color: #0d94891a; border-radius: 12px !important;">
+                      <i class="fa-solid fa-bag-shopping me-2"></i>Add to Cart
+                   </div>
+                </div>              
+             </div>
+         </div>
+
+          <div class="card hov7  col-12 col-md-4 m-3" style="width: 32rem; background-color: #203856; border: 1px solid #ffffff;">
+              <div class="icons6">
+                   <span class="fw-bold">- 55%</span>
+              </div>
+              <img src="https://bootstrapmade.com/content/demo/ShopWise/assets/img/product/product-5.webp" class="card-img-top" alt="...">
+             <div class="card-body">
+                 <div class="card-title">
+                 <i class="fa-solid fa-star star"></i>
+                 <i class="fa-solid fa-star star"></i>
+                 <i class="fa-solid fa-star star"></i>
+                 <i class="fa-solid fa-star star"></i>
+                 <i class="fa-solid fa-star star"></i>                 
+                 <span class="fs-5 fw-normal" style="color: #ced4dfbb;">(245)</span>
+                </div>
+                <p class="card-text fw-semibold fs-5 fontfam">Artisan Porcelain Collection</p>
+                <div>
+                   <span class="text-decoration-line-through fs-5">$95</span>
+                   <span class="fs-4 color fw-semibold">$43</span>
+                </div>
+                <div class="text-center mt-3">
+                   <div class="btn fw-bold rounded-2 py-2 px-4 fw-normal color hov6"
+                      style="border: 1px solid  #0d9488; font-size: 24px; background-color: #0d94891a; border-radius: 12px !important;">
+                      <i class="fa-solid fa-bag-shopping me-2"></i>Add to Cart
+                   </div>
+                </div>              
+             </div>
+         </div>        
+
+       </div>
+    </div>
+
+    <div class="container mt-5">
+        <h3 class="text-center">© Copyright ShopWise. All Rights Reserved.</h3>
+        <h4 class="text-center">Designed by BootstrapMade</h4>
+    </div>       
+</div>                                      
+    
+</body>
+</html>
+
+                      
+                            
